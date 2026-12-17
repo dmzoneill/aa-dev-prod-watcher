@@ -20,16 +20,16 @@
   },
   "homepage": "https://github.com/dmzoneill/aa-dev-prod-watcher#readme",
   "dependencies": {
-    "@babel/plugin-transform-runtime": "^8.1.5",
+    "@babel/plugin-transform-runtime": "^8.1.6",
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
     "@mui/material": "^9.6.0",
     "@mui/styled-engine-sc": "^9.6.0",
     "@types/jest": "^30.0.0",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "axios": "^1.22.0",
     "babel-preset-react-app": "^10.1.0",
-    "js-yaml": "^5.5.1",
+    "js-yaml": "^5.6.0",
     "react": "latest",
     "react-countdown": "^2.3.6",
     "react-dom": "latest",
@@ -55,7 +55,7 @@
     "tsc-watch": "^7.2.1",
     "typescript": "^7.0.2",
     "webpack": "^5.113.0",
-    "webpack-cli": "^7.3.2",
-    "webpack-dev-server": "^6.2.0"
+    "webpack-cli": "^7.3.3",
+    "webpack-dev-server": "^6.2.1"
   }
 }
